@@ -1,0 +1,61 @@
+name: Monitor de taxas PagBank
+
+on:
+  schedule:
+    - cron: "17 11 * * *"        # todo dia às 08:17 (horário de Brasília)
+  workflow_dispatch:              # botão "Run workflow" para rodar na mão
+  push:
+    branches: [feature/coletor]   # TEMPORÁRIO: só para testar antes do merge
+
+permissions:
+  contents: write
+
+jobs:
+  monitorar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o código
+        uses: actions/checkout@v4
+
+      - name: Criar a branch data, se ainda não existir
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! git ls-remote --exit-code --heads origin data > /dev/null 2>&1; then
+            tmp=$(mktemp -d)
+            git -C "$tmp" init -b data
+            git -C "$tmp" -c user.name="price-watch-bot" -c user.email="price-watch-bot@users.noreply.github.com" commit --allow-empty -m "Cria branch de dados"
+            git -C "$tmp" remote add origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+            git -C "$tmp" push origin data
+          fi
+
+      - name: Baixar o histórico (branch data)
+        uses: actions/checkout@v4
+        with:
+          ref: data
+          path: data
+
+      - name: Instalar o Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Instalar as bibliotecas
+        run: pip install -r requirements.txt
+
+      - name: Rodar o monitor
+        env:
+          EMAIL_USER: ${{ secrets.EMAIL_USER }}
+          EMAIL_PASSWORD: ${{ secrets.EMAIL_PASSWORD }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+        run: python main.py
+
+      - name: Salvar o histórico
+        run: |
+          cd data
+          git config user.name "price-watch-bot"
+          git config user.email "price-watch-bot@users.noreply.github.com"
+          git add price_history.csv
+          git commit -m "Coleta de $(date -u +'%Y-%m-%d %H:%M UTC')" || echo "Nada para salvar"
+          git push origin data
