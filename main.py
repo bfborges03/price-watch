@@ -1,4 +1,7 @@
+import os
+
 from src.collector import coletar
+from src.notifier import enviar_email, montar_email
 from src.storage import carregar_ultima_coleta, comparar, salvar
 
 def main():
@@ -7,12 +10,16 @@ def main():
     mudancas = comparar(anterior, atual)
     salvar(atual)
 
-    if anterior is None:
-        print("Primeira coleta: histórico criado")
-    elif mudancas.empty:
-        print("Sem mudanças desde a ultima coleta")
+    assunto, corpo = montar_email(mudancas, anterior is None)
+    print(assunto)
+    print(corpo)
+
+    if os.environ.get("EMAIL_USER"):
+        enviar_email(assunto, corpo)
+        print("E-mail enviado.")
     else:
-        print(f"{len(mudancas)} taxas mudaram:")
-        print(mudancas.to_string(index=False))
+        print("EMAIL_USER não configurado: e-mail não enviado.")
+
+
 if __name__ == "__main__":
     main()
