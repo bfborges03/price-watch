@@ -53,14 +53,6 @@ jobs:
 
       - name: Salvar o histórico
         run: |
-          echo "--- pasta atual ---"
-          pwd
-          echo "--- arquivos na raiz ---"
-          ls -la
-          echo "--- arquivos em data ---"
-          ls -la data
-          echo "--- procurando o CSV ---"
-          find . -name "price_history.csv" -not -path "./.git/*"
           cd data
           git config user.name "price-watch-bot"
           git config user.email "price-watch-bot@users.noreply.github.com"

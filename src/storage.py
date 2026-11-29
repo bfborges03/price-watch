@@ -1,7 +1,7 @@
 from pathlib import Path
 import pandas as pd
 
-ARQUIVO_HISTORICO = Path("data/price_historico.csv")
+ARQUIVO_HISTORICO = Path("data/price_history.csv")
 CHAVE = ["tabela", "metodo_pagamento", "grupo_bandeira"]
 
 def carregar_ultima_coleta():
