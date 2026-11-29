@@ -13,8 +13,8 @@ def montar_email(mudancas, primeira_coleta):
         )
     if mudancas.empty:
         return (
-            "price-watch: sem mudanças hoje",
-            "Olá! Aqui está a atualização: nenhuma taxa mudou "
+            "price-watch: sem mudanças essa semana",
+            "Olá! Aqui está a atualização semanal: nenhuma taxa mudou "
             "desde a última coleta.",
         )
     corpo = (
