@@ -335,3 +335,87 @@ acima-2000,Acima de R$ 2.000,Parcelado 11x,Visa e Mastercard,13.48,2026-11-30T21
 acima-2000,Acima de R$ 2.000,Parcelado 11x,Elo e demais bandeiras,14.78,2026-11-30T21:15:47-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
 acima-2000,Acima de R$ 2.000,Parcelado 12x,Visa e Mastercard,13.78,2026-11-30T21:15:47-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
 acima-2000,Acima de R$ 2.000,Parcelado 12x,Elo e demais bandeiras,15.08,2026-11-30T21:15:47-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Pix,Visa e Mastercard,0.0,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Pix,Elo e demais bandeiras,0.0,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Débito,Visa e Mastercard,0.58,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Débito,Elo e demais bandeiras,2.57,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Crédito à vista,Visa e Mastercard,0.58,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Crédito à vista,Elo e demais bandeiras,4.34,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 2x,Visa e Mastercard,3.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 2x,Elo e demais bandeiras,7.02,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 3x,Visa e Mastercard,3.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 3x,Elo e demais bandeiras,7.02,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 4x,Visa e Mastercard,4.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 4x,Elo e demais bandeiras,8.02,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 5x,Visa e Mastercard,5.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 5x,Elo e demais bandeiras,9.02,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 6x,Visa e Mastercard,6.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 6x,Elo e demais bandeiras,10.02,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 7x,Visa e Mastercard,7.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 7x,Elo e demais bandeiras,10.72,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 8x,Visa e Mastercard,7.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 8x,Elo e demais bandeiras,10.72,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 9x,Visa e Mastercard,7.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 9x,Elo e demais bandeiras,10.72,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 10x,Visa e Mastercard,7.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 10x,Elo e demais bandeiras,10.72,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 11x,Visa e Mastercard,7.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 11x,Elo e demais bandeiras,10.72,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 12x,Visa e Mastercard,7.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+promocional,Promocional,Parcelado 12x,Elo e demais bandeiras,10.72,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Pix,Visa e Mastercard,0.99,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Pix,Elo e demais bandeiras,0.99,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Débito,Visa e Mastercard,2.39,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Débito,Elo e demais bandeiras,2.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Crédito à vista,Visa e Mastercard,4.99,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Crédito à vista,Elo e demais bandeiras,6.17,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 2x,Visa e Mastercard,9.91,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 2x,Elo e demais bandeiras,11.1,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 3x,Visa e Mastercard,11.29,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 3x,Elo e demais bandeiras,12.48,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 4x,Visa e Mastercard,12.64,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 4x,Elo e demais bandeiras,13.83,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 5x,Visa e Mastercard,13.97,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 5x,Elo e demais bandeiras,15.16,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 6x,Visa e Mastercard,15.27,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 6x,Elo e demais bandeiras,16.46,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 7x,Visa e Mastercard,16.55,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 7x,Elo e demais bandeiras,17.74,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 8x,Visa e Mastercard,17.81,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 8x,Elo e demais bandeiras,19.0,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 9x,Visa e Mastercard,19.04,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 9x,Elo e demais bandeiras,20.23,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 10x,Visa e Mastercard,20.24,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 10x,Elo e demais bandeiras,21.43,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 11x,Visa e Mastercard,21.43,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 11x,Elo e demais bandeiras,22.62,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 12x,Visa e Mastercard,22.59,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+ate-2000,Até R$ 2.000,Parcelado 12x,Elo e demais bandeiras,23.78,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Pix,Visa e Mastercard,0.99,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Pix,Elo e demais bandeiras,0.99,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Débito,Visa e Mastercard,1.44,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Débito,Elo e demais bandeiras,1.65,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Crédito à vista,Visa e Mastercard,3.49,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Crédito à vista,Elo e demais bandeiras,3.49,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 2x,Visa e Mastercard,6.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 2x,Elo e demais bandeiras,8.28,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 3x,Visa e Mastercard,6.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 3x,Elo e demais bandeiras,8.28,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 4x,Visa e Mastercard,7.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 4x,Elo e demais bandeiras,9.28,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 5x,Visa e Mastercard,9.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 5x,Elo e demais bandeiras,11.28,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 6x,Visa e Mastercard,10.88,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 6x,Elo e demais bandeiras,12.18,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 7x,Visa e Mastercard,11.68,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 7x,Elo e demais bandeiras,12.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 8x,Visa e Mastercard,12.48,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 8x,Elo e demais bandeiras,13.78,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 9x,Visa e Mastercard,12.98,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 9x,Elo e demais bandeiras,14.28,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 10x,Visa e Mastercard,13.28,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 10x,Elo e demais bandeiras,14.58,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 11x,Visa e Mastercard,13.48,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 11x,Elo e demais bandeiras,14.78,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 12x,Visa e Mastercard,13.78,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
+acima-2000,Acima de R$ 2.000,Parcelado 12x,Elo e demais bandeiras,15.08,2026-12-07T21:35:53-03:00,https://pagbank.com.br/para-seu-negocio/maquininhas
